@@ -16,6 +16,6 @@ EMBEDDING_MODEL = "text-embedding-3-small"
 
 CHAT_MODEL = "gpt-4o-mini"
 
-CHUNK_SIZE = 1500
+CHUNK_SIZE = 500
 
-CHUNK_OVERLAP = 200
+CHUNK_OVERLAP = 80
